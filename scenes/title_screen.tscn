@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://dyxycoqde1s4v"]
+
+[ext_resource type="Texture2D" uid="uid://cj5bq3gjh2jq4" path="res://assets/menu screen.png" id="1_fgkus"]
+[ext_resource type="Script" uid="uid://bvf2b0ljkckgq" path="res://scripts/main_menu.gd" id="2_s4lrb"]
+[ext_resource type="FontFile" uid="uid://cueultmnkiyp5" path="res://assets/upheavtt.ttf" id="2_sa3yf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgkus"]
+bg_color = Color(0.4985323, 0.29147333, 0.26547554, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sa3yf"]
+bg_color = Color(0.20697078, 0.105429985, 0.09412163, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s4lrb"]
+bg_color = Color(0.31577298, 0.17298934, 0.15703097, 1)
+
+[node name="Title screen" type="Node2D" unique_id=261554316]
+position = Vector2(7, 0)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=430402290]
+texture_filter = 1
+offset_right = 1273.0
+offset_bottom = 720.0
+texture = ExtResource("1_fgkus")
+
+[node name="Main menu" type="Control" parent="." unique_id=1480202130]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 640.0
+offset_top = 448.025
+offset_right = 680.0
+offset_bottom = 488.025
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_s4lrb")
+
+[node name="play menu" type="VBoxContainer" parent="Main menu" unique_id=760339022]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -48.0
+offset_right = 120.0
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="play_start" type="Button" parent="Main menu/play menu" unique_id=1318438918]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_sa3yf")
+theme_override_font_sizes/font_size = 55
+theme_override_styles/normal = SubResource("StyleBoxFlat_fgkus")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sa3yf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_s4lrb")
+text = "play"
+
+[node name="exitbutton" type="Button" parent="Main menu" unique_id=734518116]
+texture_filter = 1
+layout_mode = 0
+offset_left = 468.82355
+offset_top = 236.975
+offset_right = 633.5294
+offset_bottom = 271.975
+theme_override_fonts/font = ExtResource("2_sa3yf")
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_fgkus")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sa3yf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_s4lrb")
+text = "exit
+"
+
+[node name="settingsbutton" type="Button" parent="Main menu" unique_id=1025408972]
+texture_filter = 1
+layout_mode = 0
+offset_left = -640.0
+offset_top = 231.975
+offset_right = -451.7647
+offset_bottom = 271.975
+theme_override_fonts/font = ExtResource("2_sa3yf")
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_fgkus")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sa3yf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_s4lrb")
+text = "settings"
+
+[node name="settingsmenu" type="VBoxContainer" parent="Main menu" unique_id=1029734956]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -11.075
+anchor_top = -2.7756248
+anchor_right = -7.984375
+anchor_bottom = -1.8506248
+offset_right = 40.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="CheckButton" type="CheckButton" parent="Main menu/settingsmenu" unique_id=166447081]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_sa3yf")
+theme_override_font_sizes/font_size = 46
+text = "test"
+
+[node name="Label" type="Label" parent="." unique_id=1406030664]
+offset_left = 274.0
+offset_top = 194.0
+offset_right = 976.0
+offset_bottom = 301.0
+theme_override_fonts/font = ExtResource("2_sa3yf")
+theme_override_font_sizes/font_size = 118
+text = "slime'd out"
+
+[connection signal="pressed" from="Main menu/play menu/play_start" to="Main menu" method="_on_play_start_pressed"]
+[connection signal="pressed" from="Main menu/exitbutton" to="Main menu" method="_on_exitbutton_pressed"]
+[connection signal="pressed" from="Main menu/settingsbutton" to="Main menu" method="_on_settingsbutton_pressed"]
