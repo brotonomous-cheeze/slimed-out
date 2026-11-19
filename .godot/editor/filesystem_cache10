@@ -1,18 +1,19 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1794454609
+::res://::1795059868
 icon.svg::CompressedTexture2D::2122869189606969189::1794453928::1794454029::1::::<><><>0<>0<>1f3c3c860abdff69c6975dbeee364e08<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-::res://assets/::1794454029
+::res://assets/::1794630013
 cave-tileset.png::CompressedTexture2D::2982253294872962963::1794453928::1794454029::1::::<><><>0<>0<>92d3ce775136757c6b9b61887c77e1f4<>res://.godot/imported/cave-tileset.png-892ad51967cb6d08f6c0cc9fa150655d.ctex::
 menu screen.png::CompressedTexture2D::5466563062787507529::1794453928::1794454029::1::::<><><>0<>0<>d1fb0d6dc24fc5e177038b2d7dda7664<>res://.godot/imported/menu screen.png-3e9609ed5cd6be6a68efbb6e6729743f.ctex::
 my_atlas2-sheet.png::CompressedTexture2D::1138239647676073843::1794453928::1794454029::1::::<><><>0<>0<>e511c7d151962b1764c8edc0b08bc3b2<>res://.godot/imported/my_atlas2-sheet.png-f820a7a5c07528245ef92d3d6885b660.ctex::
+Placeholder-Player-Sprite-export.png::CompressedTexture2D::6403756967968094353::1794630012::1794630013::1::::<><><>0<>0<>30856d6011357f097db3f518e14d1d37<>res://.godot/imported/Placeholder-Player-Sprite-export.png-7a64917dba3d1c85e25e480701a52835.ctex::
 upheavtt.ttf::FontFile::6186110751837044348::1794453928::1794454029::1::::<><><>0<>0<>86cb20f513e917b4117fcf9538aa165c<>res://.godot/imported/upheavtt.ttf-ba33a0836ad9e7a241460369a660ef0f.fontdata::
-::res://scenes/::1794454603
-enemy.tscn::PackedScene::2041836234248563917::1794453928::0::1::::<><><>0<>0<><>::uid://p5ub6uswmcjm::::res://scripts/enemy.gd
-player.tscn::PackedScene::3677101312862634146::1794453928::0::1::::<><><>0<>0<><>::uid://cgfmuwqy0bbnd::::res://scripts/player.gd
-title_screen.tscn::PackedScene::8892736526336128167::1794454603::0::1::::<><><>0<>0<><>::uid://cj5bq3gjh2jq4::::res://assets/menu screen.png<>uid://bvf2b0ljkckgq::::res://scripts/main_menu.gd<>uid://cueultmnkiyp5::::res://assets/upheavtt.ttf
+::res://scenes/::1794975874
+enemy.tscn::PackedScene::2041836234248563917::1794975874::0::1::::<><><>0<>0<><>::uid://p5ub6uswmcjm::::res://scripts/enemy.gd
+player.tscn::PackedScene::3677101312862634146::1794975610::0::1::::<><><>0<>0<><>::uid://cgfmuwqy0bbnd::::res://scripts/player.gd<>uid://cxia7atcuve54::::res://assets/Placeholder-Player-Sprite-export.png
+title_screen.tscn::PackedScene::8892736526336128167::1794455390::0::1::::<><><>0<>0<><>::uid://cj5bq3gjh2jq4::::res://assets/menu screen.png<>uid://bvf2b0ljkckgq::::res://scripts/main_menu.gd<>uid://cueultmnkiyp5::::res://assets/upheavtt.ttf
 world.tscn::PackedScene::380908398761465978::1794453928::0::1::::<><><>0<>0<><>::uid://qhmv1waillhb::::res://assets/my_atlas2-sheet.png<>uid://bsnhk6r8gvoww::::res://scenes/player.tscn<>uid://ckfcc3m77533d::::res://scripts/enemy_manager.gd
-::res://scripts/::1794453928
-enemy.gd::GDScript::1115981772809167302::1794453928::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://scripts/::1795054906
+enemy.gd::GDScript::1115981772809167302::1794975993::0::1::::<>CharacterBody2D<><>0<>0<><>::
 enemy_manager.gd::GDScript::5485178188799533339::1794453928::0::1::::<>Node<><>0<>0<><>::
 main_menu.gd::GDScript::3872350763959654164::1794453928::0::1::::<>Control<><>0<>0<><>::
-player.gd::GDScript::5205061819130464089::1794453928::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.gd::GDScript::5205061819130464089::1795054906::0::1::::<>CharacterBody2D<><>0<>0<><>::

@@ -3,7 +3,7 @@ extends CharacterBody2D
 var speed = 10
 var playerDir = Vector2.ZERO
 var player
-var health
+var health = 1
 var defense
 
 @onready var attacktimer = $attacktimer
@@ -26,8 +26,10 @@ func _physics_process(delta: float) -> void:
 
 		if collider.is_in_group("player") and attacktimer.is_stopped():
 			attacktimer.start()
+
+		if health <= 0:
+			die()
 			
-	
 
 func getPlayerDir() -> Vector2:
 
@@ -53,8 +55,17 @@ func getPlayerDir() -> Vector2:
 func _on_attacktimer_timeout() -> void:
 	attack()
 
+
 func attack():
 	player.take_damage(10)
+
+
+func take_damage(damage):
+	health -= damage
+	print(health)
+
+func die():
+	queue_free()
 
 
 
