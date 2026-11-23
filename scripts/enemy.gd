@@ -27,8 +27,8 @@ func _physics_process(delta: float) -> void:
 		if collider.is_in_group("player") and attacktimer.is_stopped():
 			attacktimer.start()
 
-		if health <= 0:
-			die()
+	if health <= 0:
+		die()
 			
 
 func getPlayerDir() -> Vector2:
